@@ -31,6 +31,9 @@ A curated list of practical open-source utilities, FFmpeg recipes, browser tools
 - **[Puriora Free SRT / VTT Editor & Time Shifter](https://puriora.com/tools/srt-subtitle-editor)** — Edit cues, shift timing (+/- ms), strip HTML/ASS/SDH tags, and convert SRT ↔ WebVTT ↔ TXT locally in browser.
 - **[Puriora TikTok / Reels / Shorts Safe Zone Checker](https://puriora.com/tools/subtitle-safe-zone-checker)** — Preview 9:16 vertical videos behind accurate platform UI overlays so captions never get covered.
 - **[Puriora Video Frame Extractor](https://puriora.com/tools/video-frame-extractor)** — Extract native-resolution PNG/JPG stills and 6-frame storyboards locally in HTML5 Canvas.
+- **[Puriora SRT / VTT to Clean Transcript (.TXT) Converter](https://puriora.com/tools/srt-to-txt-converter)** — Strip timestamps, cue indices, and tags into clean paragraphs or transcripts locally.
+- **[Puriora Subtitle Reading Speed (CPS/WPM) & Overlap QA Checker](https://puriora.com/tools/subtitle-reading-speed-checker)** — Validate SRT/VTT files against Netflix & YouTube QA specs and auto-fix overlapping timestamps in 1 click.
+- **[Puriora Video Aspect Ratio & Subtitle Crop-Loss Calculator](https://puriora.com/tools/video-aspect-ratio-calculator)** — Compute even-pixel 16:9 / 9:16 / 4:5 dimensions and measure frame area lost when cropping subtitles.
 
 ## AI Hardcoded Subtitle & Text Removers
 
