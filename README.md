@@ -35,6 +35,7 @@ A curated list of practical open-source utilities, FFmpeg recipes, browser tools
 - **[Puriora Subtitle Reading Speed (CPS/WPM) & Overlap QA Checker](https://puriora.com/tools/subtitle-reading-speed-checker)** — Validate SRT/VTT files against Netflix & YouTube QA specs and auto-fix overlapping timestamps in 1 click.
 - **[Puriora Video Aspect Ratio & Subtitle Crop-Loss Calculator](https://puriora.com/tools/video-aspect-ratio-calculator)** — Compute even-pixel 16:9 / 9:16 / 4:5 dimensions and measure frame area lost when cropping subtitles.
 - **[Puriora Subtitle Style & FFmpeg force_style Previewer](https://puriora.com/tools/subtitle-style-previewer)** — Live 16:9 / 9:16 subtitle typography studio with Netflix/TikTok/YouTube/Anime presets, PNG mockup export, and exact FFmpeg `force_style` command generator.
+- **[Puriora Dual-Language / Bilingual SRT & VTT Subtitle Merger](https://puriora.com/tools/bilingual-subtitle-merger)** — Align and merge two SRT/VTT subtitle tracks into synchronized dual-language subtitles with optional line color tinting.
 
 ## AI Hardcoded Subtitle & Text Removers
 
